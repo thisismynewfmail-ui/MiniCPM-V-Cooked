@@ -1,0 +1,32 @@
+# Whisplay AI Chatbot – Python Edition
+# Raspberry Pi dependencies
+#
+# Install: pip install -r requirements.txt
+#
+# System packages also needed (install via apt):
+#   sudo apt install sox libsox-fmt-all mpg123 alsa-utils
+
+# ── Core ─────────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+flask>=3.0.0
+flask-socketio>=5.3.0
+
+# ── OpenAI (ASR / LLM / TTS) ────────────────────────────────────────────────
+openai>=1.30.0
+
+# ── GPIO (Raspberry Pi) ─────────────────────────────────────────────────────
+# RPi.GPIO is pre-installed on Raspberry Pi OS.
+# On non-Pi systems this is optional; the web button still works.
+RPi.GPIO>=0.7.1; platform_machine == "aarch64" or platform_machine == "armv7l"
+
+# ── Optional: Anthropic LLM ─────────────────────────────────────────────────
+# anthropic>=0.25.0
+
+# ── Optional: Google Gemini (ASR / LLM / TTS) ───────────────────────────────
+# google-genai>=1.0.0
+
+# ── Optional: Local Whisper ASR ──────────────────────────────────────────────
+# openai-whisper>=20231117
+
+# ── Optional: for audio duration detection ───────────────────────────────────
+# pydub>=0.25.1
